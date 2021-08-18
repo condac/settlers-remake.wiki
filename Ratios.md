@@ -9,6 +9,8 @@ All these numbers are based on sandbox testing.
 
 3 Farms can supply 1 bakery and 1 pigfarm
 
+1 Bakery can supply 4 Coal mines
+
 # Preferred foods
 
 If a miner is supplied with preferred food it will get more work done per food item. 
@@ -38,4 +40,4 @@ Gold mine
 
 1 Coal mine can supply about 3 Coal using facilities (smelters OR weapon smith). 
 
-1 iron mine can supply about 3 smelters, depending on productivity output. 
+1 iron mine can supply about 3-4 smelters, depending on productivity output. 
