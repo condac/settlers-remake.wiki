@@ -17,6 +17,8 @@ A setup of 3 grain farms, 1 pig farm, 2 bakery, 1 wind mill, 1 slaughter and 1 f
 
 Set Bread only to coal mines, Meat only to iron mines, and fish 80% to gold and 20% to coal.  
 
+If added 1 grain farm you can add 4 smelters as first upgrade path. 
+
 # Preferred foods
 
 If a miner is supplied with preferred food it will get more work done per food item. 
