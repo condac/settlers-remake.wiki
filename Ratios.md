@@ -11,6 +11,12 @@ All these numbers are based on sandbox testing.
 
 1 Bakery can supply 4 Coal mines
 
+## no food wasted stratergy
+If food is given to only the correct mine it can be very efficient. 
+A setup of 3 grain farms, 1 pig farm, 2 bakery, 1 wind mill, 1 slaughter and 1 fisher, can keep a setup with 5 iron smelter, 2 gold smelter and 10 weaponsmiths going in full production. Given the mines have high production and not waste food. 
+
+Set Bread only to coal mines, Meat only to iron mines, and fish 80% to gold and 20% to coal.  
+
 # Preferred foods
 
 If a miner is supplied with preferred food it will get more work done per food item. 
