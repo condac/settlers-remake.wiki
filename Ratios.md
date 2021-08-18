@@ -7,7 +7,7 @@ All these numbers are based on sandbox testing.
 
 # Food production
 
-3 Farms can supply 1 bakery and 1 pigfarm
+3 Farms can supply 2 bakery and 1 pigfarm. 
 
 1 Bakery can supply 4 Coal mines
 
