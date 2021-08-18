@@ -36,6 +36,6 @@ Gold mine
 
 1 Iron smelter works slightly faster than one weapon smith, making iron pile up. Ratio is about 3:4 smelter:weapon
 
-1 Coal mine can supply about 2 smelters OR weapon smith. 
+1 Coal mine can supply about 3 Coal using facilities (smelters OR weapon smith). 
 
 1 iron mine can supply about 3 smelters, depending on productivity output. 
